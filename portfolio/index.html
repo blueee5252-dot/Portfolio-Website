@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>Michael K Portfolio</title>
+            <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+            
+        <header>
+            <div class="container">
+                <h1>Michael K</h1>
+                <p>IT and Web Development Major / Game Developer / Modeler</p>
+                <nav>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#contact">Contact</a></li>                      
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+<!-- content stuff -->
+    <main class="container">
+        
+        <!-- My About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am an 18 year old IT and Web Development student with a deep passion for the future of technology and AI. 
+                I have been in the game development scene for nearly 7 years, creating and selling popular games on Roblox. 
+                With over 8+ years of experience in Building and Modeling using Blender and Roblox Studio, I am now transitioning 
+                into professional coding to build my own systems and explore the frontiers of AI development which I am excited for.
+            </p>
+        </section>
+
+        <!-- My projects section -->
+        <section id="projects">
+            <h2>Current Projects</h2>
+            
+            <!--Website Im Making-->
+            <div class="project-card">
+                <h3>Legit Auction</h3>
+                <img src="project.png" alt="Screenshot of auction listing dev panel" />
+                <p>
+                    This is a live auction website that I'm making with my partner. I am using Digital Ocean for the hosting,
+                    and have the domain set up on NameCheap.
+                </p>
+                <a href="https://legit.auction" target="_blank">Go to Website</a>
+            </div>
+
+            <hr />
+
+            <h3>Project History</h3>
+            <p>comparison of my development experience across platforms.</p>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Platform</th>
+                        <th>Role</th>
+                        <th>Experience</th>
+                        <th>Database Used</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Roblox</td>
+                        <td>Builder / Modeler</td>
+                        <td>8+ Years</td>
+                        <td>DataStore / MongoDB</td>
+                    </tr>
+                    <tr>
+                        <td>Website (Legit Auction)</td>
+                        <td>Owner</td>
+                        <td>Learning</td>
+                        <td>SQL / Digital Ocean</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+
+        <!-- Build Showcase-->
+                
+        <section id="gallery">
+            <h2>3D Build Showcase</h2>
+            <div class="grid-showcase">
+                 <div class="buildShowcase">
+                    <video width="100%" controls="controls" title="Some park area">
+                        <source src="showcase.mp4" type="video/mp4" />
+                    </video>
+                    <p>Park spawn area (unfinished), video fps is low because it got compressed.</p>
+                </div>
+            </div>
+        </section>
+                <div class="buildShowcase">
+                    <img src="build1.png" alt="Office" />
+                    <p>Office area for backrooms game I sold.</p>
+                </div>
+
+                <div class="buildShowcase">
+                    <img src="build2.png" alt="Lounge" />
+                    <p>Lounge area for backrooms game I sold.</p>
+                </div>
+            </div>
+<!--my skills section-->
+        <section id="skills">
+            <h2>Skills</h2>
+            
+            <h3>Core Skills</h3>
+            <ul>
+                <li><strong>Game Design and Development:</strong> 7+ years of experience creating gameplay loops and mechanics.</li>
+                <li><strong>Project Management:</strong> Experienced in leading teams and managing development studios.</li>
+                <li><strong>3D Modeling:</strong> 8+ years using Blender and Roblox Studio.</li>
+                <li><strong>Using Databases:</strong> Familiar with setting up databases with games and websites.</li>
+            </ul>
+
+            <h3>Database/SQL Work</h3>
+            <p>I am learning as of now how to handle data using these concepts:</p>
+            <ul>
+                <li><strong>Window Functions:</strong> Used to rank/number items in a list.</li>
+                <li><strong>Pivoting:</strong> Turning rows of data into columns to make them more easy to read.</li>
+                <li><strong>Grouping Sets:</strong> A way to group data in multiple categories at the same time.</li>
+            </ul>
+        </section>
+
+        <!--contact-->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p><strong>Email:</strong> <a href="mailto:fuuseen.55@gmail.com">fuuseen.55@gmail.com</a></p>
+            <p><strong>Phone:</strong> 253-111-1111</p>
+
+            <form action="#" method="post">
+                <label for="name">Your Name:</label><br />
+                <input type="text" id="name" name="name" required="required" /><br /><br />
+
+                <label for="message">Message:</label><br />
+                <textarea id="message" name="message" rows="4" required="required"></textarea><br /><br />
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+    <footer>
+        <p>2025 Michael K. made with HTML5 and CSS.</p>
+    </footer>
+
+    </body>
+</html>
